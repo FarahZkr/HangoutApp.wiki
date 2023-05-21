@@ -9,3 +9,5 @@
 * Users get a notification on their phone so that way they can see the exact place and time and address of the meetup (either email, sms, etc.), allow notes to leave short messages (comments for each place that they like/dislike)
 
 * Add a tab of the different options they have and that allows them to filter out their options (If nothing was found in the middle, add a message and show the choices they have, e.g. for restaurants: "Mexican, Indian, fast food, etc")
+
+* Voting system, thumbs up/down
