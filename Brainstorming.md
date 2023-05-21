@@ -10,4 +10,4 @@
 
 * Voting system, thumbs up/down
 
-* We could add a messaging system to the app (send each other the places they find through the map) X NOT SURE YET.
+* We could add a messaging system to the app (send each other the places they find through the map) => X NOT SURE YET.
